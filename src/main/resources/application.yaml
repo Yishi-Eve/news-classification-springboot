@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: news-classification
+
+server:
+  port: 8080
+
+# 自定义算法服务配置
+ai-service:
+  # 这里的 bert-node 和 svm-node 是之后 docker-compose 里的服务名
+  bert-url: http://bert-node:8001
+  svm-url: http://svm-node:8002
